@@ -1,0 +1,81 @@
+ 
+A: Art. 9-C, Sec. 2(1) of the Constitution16, setting aside the express conferment of 
+authority in the Omnibus Election Code (OEC). 
+ 
+Just a few cases on the COMELEC regarding the second requisite – Its rules must 
+not be ultra vires.  
+ 
+Fermin v. COMELEC 
+Issue 1: 
+●​
+There is a petition for disqualification under Sec. 68 of the OEC.  
+●​
+There are essentially at least two (2) grounds for disqualification:17  
+(1)​ Election offenses (vote buying, etc.); and  
+(2)​ Permanent residence abroad. 
+●​
+Here now comes the COMELEC rule adding a third ground: 
+Non-registration as a voter. This is ruled as ULTRA VIRES because this 
+would have been an amendment to the law, which is not allowed.  
+Issue 2: 
+●​
+Under Sec. 78 of the OEC, when can a petition to deny due course or to 
+cancel certificate of candidacy be filed? Within 25 days from the filing of 
+the COC.  
+●​
+Here now comes the COMELEC Rule, which reiterates the deadline, but 
+adds that within 25 days from the filing of the COC, BUT NOT LATER 
+THAN 5 DAYS FROM THE DEADLINE FOR THE FILING OF THE 
+CERTIFICATE OF CANDIDACY.  
+●​
+Illustration: Let’s say that the filing period, when candidates can file their 
+certificates, is from Sept. 25 to Oct. 1. Since most of the candidates are 
+“epal,” dramatic, they would file on the last day, in this example, a 
+candidate filed his COC on Oct. 1. Under Sec. 78, anyone who wants to 
+challenge (petitioner) would have until Oct. 26, but if we were to follow the 
+addendum in the COMELEC Rule (...but not later than 5 days from the 
+17 CLC categorized the grounds into 2 
+16 SECTION 2. The Commission on Elections shall exercise the following powers and 
+functions: 
+ 
+(1) Enforce and administer all laws and regulations relative to the conduct of an election, 
+plebiscite, initiative, referendum, and recall. x x x 
+deadline for the filing of COC), that means that the petitioner would have 
+lost 20 days because the deadline now for the filing now would only be 
+until Oct 6. 
+●​
+The Court ruled that the addendum was UNCONSTITUTIONAL for being 
+ultra vires, i.e., beyond the scope of the authority given to COMELEC, 
+because COMELEC Rules cannot amend law. 
+ 
+CLC Side Kwento: Noong buhay pa si COMELEC Chairman Brillantes, I asked 
+him about this. Sabi ko, “Sir, bakit ba na dyan pa rin sa rules niyo yung “but not 
+later than 5 days”? Matagal na yang [declared] unconstitutional eh.” Sagot niya,  
+“Hayaan mo na lang, Caloy. ‘Di naman alam ng mga abogado yan.” Kasi ang 
+problema nila, ang dami-dami kasi nagfa-file kaya when they dismiss, they invoke 
+that addendum tapos bahala na lang sila mag-MR and mag-akyat sa SC para 
+lang daw ma-lessen ang workload nila. Because of that COMELEC rule, even the 
+SC has been misled into still announcing today na ang deadline for 78 petitions 
+would be kasama yung “but not later than 5 days”. The lastest mistake of the SC 
+would have been in Buenafe v. Marcos, which is fairly recent. But I insert this in 
+the discussion for the purpose of emphasizing this rule insofar as COMELEC is 
+concerned. The ultra vires rule.”  
+ 
+Republic Act No. 7941 (Party-list Act) 
+●​
+Once the list of nominees is filed, it cannot be amended. However, 
+substitution is allowed only on three grounds:  
+(1)​ death,  
+(2)​ permanent incapacity, and  
+(3)​ withdrawal of the nominee or his nomination (the nominee wants 
+to withdraw his nomination).  
+●​
+COMELEC added the fourth ground: false substitution - withdrawal of 
+the partlist of the nomination.  
+●​
+The Court ruled that it is unconstitutional because it does not comply with 
+the second requisite for a valid administrative rule or regulation.  
+ 
+COMMISSION ON AUDIT 
+96 
+

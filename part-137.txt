@@ -1,0 +1,71 @@
+ 
+No. The votes cast for disqualified party-lists remain included in determining the 
+2% threshold.  
+ 
+Now, for the third parameter. Before diving into it, a few preliminary points:  
+First, do you need a law to create a legislative district?  Yes.  
+ 
+Now, what was the first parameter? 20% of the total seats in the House of 
+Representatives must be reserved for party-list representatives. So let's walk 
+through the math again to calculate that 20%.  
+ 
+Illustration 
+Q: Suppose four new legislative districts are created by law. That means we 
+now have to reckon with an additional party-list seat. Do you need a 
+separate law to create or recognize that new party-list seat? 
+A: According to BANAT v. COMELEC, the answer is no. The creation of an 
+additional party-list seat occurs by operation of the Constitution. COMELEC 
+merely acknowledges and implements the new seat through a resolution.  
+ 
+Q: Before moving to the next parameters, another question arises: Must all 
+party-list seats be filled? In other words, is it mandatory to fill 100% of the 
+available party-list seats? 
+A: There is a slight qualification here. The basic answer of the Supreme Court is 
+no, and the primary reason lies in the fourth parameter: Republic Act No. 7941 
+limits each party-list to a maximum of three (3) representatives. 
+ 
+The Court essentially demonstrated this through basic mathematics. Suppose, 
+there are 50 party-list seats available, representing 20% of a 250-member House. 
+(50 is indeed 20% of 250, right? Yes.) 
+ 
+Now, suppose—hypothetically—there were only 10 party-lists accredited to 
+participate in the election. (This is obviously an extreme example, but just for 
+illustration.) Under R.A. 7941, each of those 10 party-lists can obtain a maximum 
+of only 3 representatives.  
+ 
+Let's do the math: 10 party-lists, assuming all 10 win the maximum allocation. 10 
+times 3 equals 30 representatives. But there are 50 total party-list seats available, 
+meaning there would be 20 vacant seats. Where would those representatives 
+come from? So in that sense, it is not mandatory to fill 100% of the party-list 
+seats. 
+ 
+However, the Court quickly added: every effort should be made, as much as 
+possible, to fill all available seats. That is the more important principle, which 
+brings us to the third parameter. 
+ 
+Let's link this back to the second parameter where we talked about the 
+"two-percenters." They are guaranteed one seat each. So here, class, we arrive at 
+the first allocation of seats. 
+ 
+The first thing COMELEC does: suppose 100 party-lists participate in an 
+election. How many total party-list seats do we have available?  
+To simplify the illustration, let's say there are 50 party-list seats. Now, how many 
+two-percenters are there? Because the two-percenters, I repeat, are guaranteed 1 
+seat each. Suppose—hypothetically—52 party-lists reach 2% or higher of the 
+total votes cast, but there are only 50 available seats. Right? 52 party-lists qualify 
+as two-percenters, and each is entitled to 1 seat. So in the first allocation, you 
+simply rank them by their percentage of total votes: Party-List A got 3.6% of the 
+votes, Party-List B got 2.8%, and so on. You get the point? Then it's just a matter 
+of assigning 1 seat each from highest to lowest—Party-List A gets 1 seat, 
+Party-List B gets 1 seat—until all 50 seats are exhausted. 
+ 
+If that happened—which is highly unusual and practically unlikely—all party-list 
+seats would be completely filled during the first allocation, meaning there would 
+be no need for a second allocation.  
+ 
+So to illustrate how we move to the second allocation, let's not use that first 
+extreme example. Instead, let me say that in a given party-list election, there are 
+30 party-lists that qualify as two-percenters (guaranteed one seat each). That is 
+still a high number, but it keeps my math simple. There are 30 of them. So in the 
+137 
+

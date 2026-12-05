@@ -1,0 +1,71 @@
+ 
+ 
+So please note this distinction thatif a candidate whose COC is ultimately 
+voided has already assumed office and sits as an incumbent:  
+●​
+Under Section 68, they were a de jure officer (until ousted).  
+●​
+Under Section 78, they were merely a de facto officer. 
+ 
+Mangudadatu v. COMELEC 
+However, today, because of this case, does that distinction between Section 68 
+and Section 78 petitions even matter anymore insofar as local elective officials are 
+concerned, or in instances where a successional order is prescribed by law? (As, 
+for instance, with the President's constitutionally prescribed line of succession.) 
+ 
+The rule under Mangudadatu is this: Regardless of whether the disqualification 
+is based on Section 68 or Section 78, the person who takes over is always the 
+statutory or constitutional successor. 
+ 
+The old rule you studied - discard that; you now apply Mangudadatu v. 
+COMELEC. This applies only to situations where an order of succession is 
+explicitly prescribed by law.  
+ 
+Consequently, this rule does not apply to Congress, where if there is a 
+vacancy in a legislative seat a District Representative seat on the ground of a 
+Section 78 petition. We do not know for certain what the rule is under 
+Mangudadatu yet, because the established rule—which has not been explicitly 
+changed—goes like this: 
+Suppose Candidate A ran against Candidate B in a two-candidate contest for the 
+1st District of, say, Antipolo. Candidate A challenged Candidate B's citizenship, 
+arguing that B is a dual citizen, while B claimed to be a natural-born citizen. 
+Candidate B won the election and assumed office. Later, B was found to have 
+deliberately made a material false representation, leading to B's disqualification 
+under Section 78. That disqualification gives rise to a vacancy in the House of 
+Representatives.   
+ 
+Now, if we base this on the traditional rule, upon disqualification, B's Certificate of 
+Candidacy was void ab initio. In other words, B was legally never a candidate at 
+all.  Therefore, who should take over? Based on the general rule, Candidate A - 
+the candidate who received the highest number of valid votes.  
+ 
+Notice: Candidate A is not to be referred to as the "second placer." The phrase 
+"second placer rule" is heavily misused. Think about it: in a race between A and 
+B, B is disqualified because B was never a candidate to begin with. So who was 
+the only valid candidate? Candidate A! Is Candidate A a "second placer"? Second 
+place to whom, when B was never a candidate? So if you are asked a question on 
+this point in the Bar exam, do not say that the "second placer" assumes office. 
+Instead, state that the qualified candidate who obtained the highest number 
+of valid votes assumes the office. Avoid calling them the second placer. 
+ 
+Anyway, we don't know with certainty how Mangudadatu impacts the House of 
+Representatives or the Senate. In a two-candidate district race, or even in a 
+Senate race where a winning candidate is disqualified for lacking a valid 
+COC—should the 13th placer in the Senate take over? For a district 
+representative, should the opponent with the highest number of valid votes take 
+over? We don't know for sure, because that was not addressed in 
+Mangudadatu. But since this emains the established doctrine for legislative 
+seats, if you are asked about that specific scenario, you apply the existing 
+principle. 
+ 
+After all, how else would a de jure vacancy in the House or the Senate be filled if 
+no candidate can rightfully assume it? You apply Article VI, Section 9 of the 1987 
+Constitution—you call a special election, because there is no statutory order of 
+succession for legislative positions. 
+So I hope you keep those perspectives in mind. That covers my main points on 
+these disqualification rules. 
+ 
+PARTY-LISTS (RA 7941) 
+ 
+134 
+

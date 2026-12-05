@@ -1,0 +1,70 @@
+ 
+ 
+Even not belonging to a major political party cannot be treated as an 
+indication of a nuisance candidacy. That is the most important takeaway from 
+Marquez  
+ 
+Alright, now for a slight technicality. I doubt this will be asked in the Bar exams, 
+but I will mention it anyway because it has been a recurring issue since its 
+promulgation. You know the basic rule in election law: if a nuisance candidate 
+is properly disqualified under Section 69, a vote for that nuisance candidate 
+is not considered a stray vote. Instead, it will be counted in favor of the bona 
+fide candidate.  A vote for a nuisance candidate is not stray; it gets counted 
+in favor of the bona fide candidate. 
+ 
+Illustration 
+There are candidates for Mayor: Ramos A and Ramos B. That's what is listed on 
+the ballot. Let's add another one to make it more interesting: Santos A. So there 
+are three candidates: Ramos A, Ramos B, and Santos A. Ramos B is declared a 
+nuisance candidate. Remember: his name was already printed on the ballot when 
+he was disqualified under Section 69. 
+ 
+So people cast their votes. The oval for Ramos B, the nuisance candidate, was 
+shaded. So the vote was cast for the nuisance candidate. 
+ 
+Rule: Is that vote invalid? No. The rule is that the vote for Ramos B will be 
+counted in favor of Ramos A. 
+ 
+Now, my question is this: Does that settled rule in election law still apply today 
+considering the automation of elections? 
+Yes. Dela Cruz v. COMELEC; following Martinez v. COMELEC. Why? Because 
+the tendency for voter confusion remains despite the automation of elections. 
+Precisely as I told you, by the time a disqualification under Section 69 is usually 
+promulgated, the ballots have already been printed. The name of the nuisance 
+candidate is already listed on the ballot, so the potential for confusion is still 
+present.  Now, the key distinction is this: that rule applies only to single-seat 
+positions; it does not apply to multiple-candidate positions. It works for 
+single-winner races like mayor or vice mayor. But when you are talking about 
+multi-seat races—for example, city councilor—here is how it plays out: 
+ 
+Illustration 
+Suppose in a legislative district, there are 10 councilor seats up for grabs, and 
+there are 15 candidates vying for those 10 slots. Among those 15 candidates are 
+Ramos A (the bona fide candidate) and Ramos B (the nuisance candidate). Out of 
+those 15 candidates on the ballot, how many ovals is a voter allowed to shade? 
+10, right? So suppose a voter shades Ramos A, also shades Ramos B, and then 
+shades 8 other candidates, completing their 10 total votes. 
+ 
+Do you count the vote shaded for Ramos B in favor of Ramos A to stay 
+consistent with the earlier rule? 
+No. Because if you count the vote cast for Ramos B (the nuisance candidate) and 
+credit it to Ramos A, there is already a vote for Ramos A on that exact same 
+ballot. If you applied the general rule here, that single ballot would result in two 
+votes credited to Ramos A for the same candidate line. I believe this is Aquino v. 
+COMELEC.  
+ 
+ 
+ 
+DEADLINES 
+ 
+Under Section 68, a petition may be filed anytime from the filing of the Certificate 
+of Candidacy (COC) until the day of proclamation. That is a broad window, so 
+let's qualify what "on the day of the proclamation" means. In a recent 
+pronouncement of the Court - where there was a discussion regarding electronic 
+timestamps and email filings …  
+ 
+Illustration 
+Suppose, class, a petition under Section 68 (vote-buying) comes up like this: Say 
+the candidate's proclamation happened on May 15 at 1:00 PM. The winner was 
+132 
+

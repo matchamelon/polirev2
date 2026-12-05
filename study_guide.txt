@@ -1,0 +1,2343 @@
+
+--- PAGE 1 ---
+Political Law Review | Study Guide
+Page 1
+Political Law Review
+Structured study guide: doctrines, provisions and cases, rebuilt from lecture notes (Atty. Cruz, 4L)
+How to use this guide
+Your source was a lecture transcript (Atty. Cruz, 4L, Oct 15 to
+Nov 24) with many fragments. Each topic below is rebuilt as: rule
+→ provision → cases (facts and doctrine) → illustration. Tagalog
+asides were translated into plain English. Where the transcript
+was too broken to be sure, I say so (unclear in notes) instead of
+guessing. Items marked ‡ come from general legal knowledge,
+not the transcript; verify them. Bar tips from the lecturer are
+labelled Bar tip.
+#
+Topic
+1
+State immunity from suit; consent; COA money claims
+2
+Separation of powers: tests, judicial inherent powers,
+legislative inquiry, oversight, executive privilege, Belgica
+3
+Appointments, synchronization, creation of local units
+4
+Legislative encroachment on the judiciary; condonation
+doctrine
+5
+Appropriations and the budget process
+6
+Delegation of legislative power; emergency powers;
+sessions; appointments in recess
+7
+People at large, local government, term limits
+8
+Administrative law: rule-making, adjudication, exhaustion
+9
+Economic provisions (Art. XII)
+10
+Police power, eminent domain, taxation
+11
+Health, ecology, family, privacy
+12
+Election law; party-list; quo warranto
+13
+Incompatible offices, executive prohibitions, midnight
+appointments
+14
+Judicial review; operative fact; Judiciary and Constitutional
+Commissions
+1   State Immunity from Suit
+Rule. The State cannot be sued without its consent. The hard part is
+deciding whether a suit is really "against the State" even when it
+names an official or agency. Not every suit involving the government
+needs consent.
+• No consent needed: suits for injunction or mandamus over
+property or a ministerial act. Example: the Register of Deeds or BIR
+refuses to issue a new title/registration based on a deed of sale;
+you sue the officer to compel it.
+• Consent needed: when money is involved. Suing an agent of the
+State to get money is "essentially still a suit against the State".
+The test: further affirmative act
+Ask: if the plaintiff wins, can the official pay without any further act
+by the State? If the State must still act (usually Congress passing an
+appropriation), the real defendant is the State and consent is
+required.
+Deciding whether a suit against an official is a suit against the State
+Plaintiff sues an official or agent
+Is money being claimed?
+No (property, ministerial act): no
+consent needed
+Yes: could the official pay from an
+existing appropriation?
+Yes, funds already appropriated
+(Ruiz v. Cabahug): suit proceeds
+No, needs new appropriation
+(Garcia v. Chief of Staff): consent
+required
+If the official refuses to pay despite the appropriation, the suit is then
+against the official, not the State.
+Case
+Facts → Doctrine
+Garcia v. Chief
+of Staff
+A military trainee sued the Chief of Staff for
+damages. If he won, where would the money
+come from? No appropriation existed, and no
+money leaves the Treasury without one (Art. VI,
+Sec. 29[1]). Satisfying the judgment would need
+the further affirmative act of Congress, so it is
+a suit against the State: consent required.
+Ruiz v.
+Cabahug
+An architect who designed a National Defense
+building sued the Secretary of National
+Defense. Funds for professional services were
+already appropriated; the Secretary could pay if
+he wanted. No further State action needed, so
+the suit may proceed.
+Government agencies: incorporated vs unincorporated
+Type / case
+Rule
+Incorporated
+(created by special
+law/charter: GSIS,
+SSS, BSP)
+Read the charter. A "sue and be sued"
+clause is express consent. BPI v. Bangko
+Sentral: damages claim for acts of BSP
+employees (clearing house) allowed
+because the BSP charter gives capacity to
+sue and be sued.
+Unincorporated
+(general law: BOC,
+Bureau of Printing,
+CSC)
+Look at the function. Governmental only:
+immune without consent. Both
+governmental and proprietary: find the
+primary function; if governmental, consent
+still needed.
+Mobile Arastre v.
+BOC (Bar 2013)
+The BOC is primarily governmental
+(revenue, duties). The suit arose from an
+arastre contract (proprietary). Held: even
+if the claim rests on a proprietary act, an
+agency whose main function is
+governmental cannot be sued without
+consent.
+Kinds of consent
+
+--- PAGE 2 ---
+Political Law Review | Study Guide
+Page 2
+Consent to be sued
+Express
+By general law
+By special law
+Implied
+By filing a complaint
+(counterclaim
+allowed)
+By entering a contract
+(jure gestionis)
+General law examples: LGC (sue and be sued); Commonwealth Act 327
+(money claims filed with COA). Special law example: Merritt v. Government.
+Case
+Facts → Doctrine
+Merritt v.
+Government
+A motorcycle rider was hit by a General Hospital
+ambulance. Congress passed a special law
+consenting to suit (express consent). At trial the
+State was held not liable: it answers for torts
+only when acting through a special agent (Civil
+Code, Art. 2180[6]; your notes cite Art. 2189).
+The ambulance driver was a regular employee.
+Consent to sue is not an admission of liability.
+Santiago v.
+Republic
+Donors sued to revoke a conditional donation
+after the government failed to build the
+promised improvements. Accepting a
+conditional donation is a contract; the suit
+proceeds.
+USA v. Ruiz
+A contractor sued the US over repairs at the
+Subic naval base. Test: the nature of the
+contract. Jure imperii (sovereign) acts need
+prior consent; jure gestionis (commercial) acts
+imply consent. Only gestionis contracts imply
+consent.
+USA v. Guinto
+Camp John Hay: contracts for base
+maintenance are jure imperii; contracts with
+restaurants, hotels and shops inside the camp
+are proprietary (implied consent).
+Phil. Navy v.
+Abaya
+Described as the "most important recent
+pronouncement" and involving Fort Bonifacio
+land; the transcript gives no holding (unclear in
+notes).
+Deutsche
+Gesellschaft v.
+CA; China
+National
+Machinery v.
+Santamaria
+The entity claiming immunity must prove its
+entitlement. Foreign ownership or endorsement
+alone does not settle the character of the
+transaction. A DFA certification carries weight,
+but courts may test its correctness.
+Arigo v. Swift
+The VFA criminal-jurisdiction clauses are not US
+consent to a civil petition for a writ of kalikasan
+(USS Guardian grounding).
+Illustration (jure imperii vs gestionis)
+A foreign State leases a building for its embassy: maintaining
+diplomatic premises is sovereign. If it separately subleases part
+of the property to fast-food stalls as a business, a claim arising
+from that sublease is commercial. Examine the activity that gave
+rise to the claim.
+Execution and COA review
+Consent to be sued is not consent to execution. Fiscal order
+requires that no one attaches or garnishes public funds freely. A final
+judgment against the State is referred to the Commission on Audit
+(NEA v. Morales).
+Money claims against the State
+Claim for money
+Liquidated (contract,
+purchase order,
+delivery receipt)
+Quantum meruit (no
+contract, but services
+rendered)
+Primary jurisdiction:
+COA (CA 327)
+Cannot be waived or
+lost by estoppel
+Unliquidated: COA
+only checks that an
+appropriation exists
+Pharmaceutical supplier v. Batangas: the province joined trial then
+objected; the RTC case was dismissed and the claim sent to COA. In re:
+Helen Macasaet: SC kept a quantum meruit claim anyway, for practical
+reasons (records already with the Court).
+Case
+Facts → Doctrine
+Taisei Shimizu JV v.
+COA (reiterated in
+Ponce v. COA)
+COA reviewed an arbitral award against the
+State and nullified it. Held: COA is an
+administrative body and cannot act as an
+appellate court over judgments or awards.
+In its audit role it may only check (1) that an
+appropriation exists and (2) that the
+disbursement procedure was followed.
+Separation of powers is the reason.
+2   Separation of Powers
+Foundation. The State is republican and democratic (Art. II, Sec. 1).
+Majority rule does not always prevail: elective officers are chosen by
+plurality (Grace Poe v. COMELEC was cited in this context). Each
+branch holds a specific power and may not encroach on the others;
+the three are co-equal and independent.
+• The Court is not superior. When the SC nullifies an act of the
+other branches it asserts the supremacy of the Constitution, not
+its own. Lecturer's remark (citing Fr. Bernas): in practice, the
+Constitution is what the SC says it is.
+• All branches interpret law: the Executive in enforcing, Congress in
+drafting. The SC gives the final, binding interpretation.
+• Grave abuse of discretion (GADALEJ): discretion is the faculty to
+decide either way and be correct. The Court may step in only
+when the act is capricious, despotic or whimsical. Duterte v.
+House (sinigang analogy): you cannot walk into your neighbour's
+kitchen and tell them whether to use tamarind or calamansi.
+Blending of powers
+Cooperation (checks and balances) and sharing of powers. Best
+example: the budget.
+Budget path as a web of checks
+President submits
+budget (Art. VII, Sec.
+22)
+House originates
+appropriation bills
+(Art. VI, Sec. 24)
+Senate may propose
+or concur with
+amendments
+Bicameral conference
+Presentment to
+President: sign or
+veto
+Veto override needs
+2/3 of each House
+Tolentino v. Sec. of Finance (reiterated in Tiño v. Duterte): the bill must
+<i>originate</i> in the House, but the Senate may amend by substitution,
+and the Senate version can become the law.
+Three tests for who holds a power
+
+--- PAGE 3 ---
+Political Law Review | Study Guide
+Page 3
+Test / case
+Content
+1. Express
+conferment
+Congress: legislative power but also
+non-legislative ones (declaring war,
+canvassing votes for President/VP,
+concurring in amnesty and treaties,
+impeachment, calling a Constitutional
+Convention). Judiciary: judicial power. Each
+exists because the Constitution says so.
+2. Necessary
+implication
+A power that can be inferred from expressly
+granted ones. Angara v. Electoral
+Commission: the law gave the Commission
+jurisdiction over election contests; it could
+also make rules of procedure and deadlines.
+Guevarra v. Inocentes: the Commission on
+Appointments is an adjunct of Congress and
+functions only while Congress is in session.
+Not a hard rule: the President appoints judges
+but cannot remove them; SC justices are
+removable only by impeachment.
+Divinagracia v.
+Consolidated
+Broadcasting
+NTC granted a permit to operate under a
+legislative franchise (a law). NTC detected
+violations and revoked it. Held: revoking the
+permit effectively repeals the franchise; an
+administrative body created by law cannot do
+that. Illustration: a mayor can suspend or
+revoke a business permit only where the
+Local Government Code or ordinance says so
+(LGC Sec. 444[b][3][iv]); check the enabling
+law before relying on implication.
+3. Residual power
+(President)
+Marcos v. Manglapus: President Aquino could
+bar the return of the Marcos remains as a
+residual executive power (now anchored in
+the Administrative Code). Where the power is
+executive in nature and not given to others,
+the President may exercise it. Laurel v. Garcia
+(Roppongi property): the President cannot
+dispose of public property without a statute
+authorizing it.
+Saguisag v.
+Executive
+Secretary
+Art. VII, Sec. 17 (faithful execution) is a duty,
+not a power. A President who refuses to
+enforce a law effectively repeals it by
+inaction, which intrudes on legislative power.
+Powers inherent in the Judiciary
+• Contempt: coercive, but also protects the independence and
+integrity of the courts.
+• Hold departure orders: once accused, liberty to travel is subject
+to court permission. Genuino v. De Lima: Gloria Arroyo (in a neck
+brace) tried to leave for medical treatment while under
+investigation for electoral sabotage. The DOJ used a watchlist
+order to stop her. Held: unconstitutional. Persons under
+preliminary investigation are only respondents, and no law lets the
+DOJ restrain the right to travel; this was an invalid delegation (an
+administrative officer made law).
+Rule
+Content
+Precautionary
+Hold Departure
+Order (A.M. No.
+18-07-05-SC)
+Issued by courts, not the executive, on
+respondents not yet accused. Applies if the
+minimum imposable penalty is at least 6 years
+and 1 day; for a foreign respondent,
+regardless of penalty. Lifting: verified motion
+plus bond, showing doubt on probable cause
+or no flight risk. It does not pre-empt the
+prosecutor's executive determination of
+probable cause; only the right to travel is
+affected.
+Legislative inquiry (Art. VI, Sec. 21) vs scrutiny (Sec. 22)
+Mode / case
+Content
+Inquiry (Sec. 21)
+Coercive: subpoena, contempt. Must be in aid
+of legislation and follow duly published rules,
+and must respect the rights of persons
+appearing.
+Scrutiny /
+question hour
+(Sec. 22)
+Consensual: department heads appear on their
+own initiative, with the President's consent, or
+at a House's request. Written questions go in at
+least 3 days before; interpellations may go
+beyond them. Executive session if the
+President says so in writing.
+Senate v.
+Medialdea
+(2022)
+During the pandemic, the Senate Blue Ribbon
+Committee invited executive officials (early
+meetings were cooperative). When questions
+turned to the Pharmally contracts (about PHP
+11B), Malacañang told officials to stop
+attending. The Senate invoked Sec. 21
+(inquiry); the Executive invoked Sec. 22
+(scrutiny). Held: dismissed as premature. Both
+sections are constitutional, and the Senate's
+own rules require it to first decide which
+section applies; it showed no sign it had.
+Case
+Facts → Doctrine
+Arnault v.
+Nazareno
+Arnault, a broker in the Tambobong/Buenavista
+estate purchase, admitted giving bribes but
+refused to name the recipient ("my lips are
+sealed"). Held (1935 Constitution): the power to
+investigate is inherent in legislation; contempt
+is a coercive power. His detention lasted until
+the Senate adjourned.
+Neri v. Senate;
+Balag v. Senate
+The Senate is a continuing institution in
+membership (only 12 of 24 seats are up every 3
+years) but not for day-to-day operations. Balag
+(also read with Garcillano): contempt
+punishment ends when the legislative
+investigation ends, usually on submission of
+the committee report. This departs from
+Arnault (which had a continuing-body
+premise).
+Three limits on every legislative inquiry (Art. VI, Sec. 21)
+1. In aid of legislation
+2. Duly published
+rules of procedure
+3. Rights of persons
+respected
+Bengzon v. Blue Ribbon: Senate probed the sequestered corporations while
+the same matter was pending in the Sandiganbayan; no pending or
+potential legislation was shown, so the inquiry was nullified.
+• Publication, not mere promulgation. People v. Garcillano:
+effectivity counts from actual release of the Official Gazette issue,
+not the date printed on it. For the 20th Congress to use rules, they
+must be published under that Congress, even if unchanged,
+because Congress is not a continuing body.
+• Ong v. Senate: House and Senate rules include a clause that rules
+"remain effective unless changed". That general clause is not
+enough for legislative inquiry rules; the specific inquiry rule (Rule
+17) must itself be published. The lecturer's summary: if published
+in the 19th Congress and unchanged, they continue to apply only
+because the specific rule so provides.
+• Due process: let the witness explain (e.g. an evasive answer).
+Rights of persons in inquiries
+
+--- PAGE 4 ---
+Political Law Review | Study Guide
+Page 4
+Right
+Rule
+Privacy
+Test: a reasonable expectation of privacy that
+society accepts. It is never absolute; a compelling
+state interest can override it (e.g. a locked
+bathroom door vs an officer with an arrest warrant).
+Financial records (ITR, bank deposits) are
+protected by statute, so Congress can lift that
+protection by law. Morfe v. Mutuc: SALN disclosure
+justified by accountability.
+Sequestered-corporation directors (PHILCOMSAT)
+could not hide behind privacy.
+Self-incrimi
+nation
+Covers testimonial compulsion only, not
+documents or physical evidence (DNA, blood,
+urine). Invoke it after appearing, question by
+question; you cannot ignore the subpoena.
+"Incriminating" means a real tendency to lead to
+criminal prosecution and conviction. OCA v. Judge
+Yu: the Court could use letters she had already
+written. Illustrations: a person who already served
+his sentence for killing Y can be asked how he did it
+(double jeopardy bars retrial); a co-accused
+granted immunity as state witness has nothing left
+to incriminate him.
+Bar tip (client subpoenaed by the Senate on a matter also in a
+criminal case)
+You cannot refuse to attend. Appear, then invoke the right
+against self-incrimination for each incriminating question.
+Refusing to appear risks legislative contempt. The sub judice
+rule: both Houses avoid inquiries that could influence a pending
+case.
+Executive privilege
+The President's power to withhold information from the public,
+Congress and even courts. It belongs to the President alone,
+extendable to alter egos (case by case). It can never shield
+wrongdoing (US v. Nixon; US v. Fitzgerald). Senate v. Ermita: an EO
+saying officials may not attend without prior consent (a blanket,
+implied privilege) is unconstitutional. The norm is to appear unless
+the President says no; doubts are resolved toward disclosure.
+Category
+Content
+Informer's
+privilege
+The identity of whoever gave information on
+violations of law.
+Presidential
+communications
+(Neri v. Senate)
+Covers military, national security, closed-door
+decision making. Needs: (1) a quintessential,
+non-delegable presidential power
+(treaty-making, appointing, pardoning); (2)
+operational proximity (communications with
+Cabinet secretaries and generals he works
+with); (3) not absolute: can yield to absolutely
+urgent need where no other source exists
+(e.g. before Congress declares war).
+Deliberative
+process (Sereno
+v. Committee)
+Collective Cabinet deliberation. Information
+from a closed-door Cabinet meeting is
+privileged; even an assistant secretary may
+raise it, but must show the information came
+from that meeting.
+Diplomatic
+negotiations
+Part of presidential communications but
+separate for importance. Historical
+confidentiality: negotiations stay confidential
+even after the treaty takes effect, after rebus
+sic stantibus issues arise, and even for a
+successor President. Akbayan v. Aquino:
+JPEPA negotiation documents held privileged;
+case became moot after disclosure.
+• Judicial privilege: Congress may summon lower-court judges
+(Agcaoili v. Fariñas, parliamentary courtesy applies); questions
+only on matters connected with official acts. SC justices appear
+only voluntarily and with the Court's concurrence.
+• Gudani v. Senga: a general ordered not to testify before the
+House. Upheld, but not as executive privilege; it was the
+President's power as Commander-in-Chief. The House keeps
+other remedies.
+Legislative oversight (Abakada Guro v. Purisima)
+Three kinds of oversight
+Scrutiny (Sec. 22):
+valid
+Inquiry (Sec. 21): valid
+Legislative veto /
+supervision: INVALID
+Veto = Congress (or its committee) interferes after the law is enacted, e.g.
+approving or amending implementing rules.
+• Why veto is void (Abakada; Macalintal v. COMELEC): (1)
+separation of powers (rule-making is executive enforcement); (2)
+presentment (changing rules changes the law without
+presentment); (3) only the SC can nullify implementing rules.
+• Permissible: Carpio v. Executive Secretary: a temporary
+committee overseeing a transition fixed by statute (PNP law/DILG
+merger), ceasing when the task ends, with no control over
+executive offices.
+Belgica v. Ochoa (2014): PDAF / pork barrel
+The GAA lump-sum for legislators (PHP 70M per House member,
+PHP 200M per Senator) had no identified projects. The vice was
+post-enactment authorization: legislators identified projects and
+released funds after the law passed. Six reasons for
+unconstitutionality:
+#
+Reason
+1
+Separation of powers: identifying projects is
+execution/enforcement, not law-making.
+2
+Invalid delegation: each identification amends the GAA, but
+only Congress as a body can amend.
+3
+Violates presentment: amendments without presentment to
+the President.
+4
+Defeats the President's item veto (Art. VI, Sec. 27[2]); a lump
+sum without PAPs cannot be partly vetoed (Gonzales v.
+Macaraig: appropriations can be partly vetoed when items
+are severable).
+5
+Undermines local autonomy (funds dangled before LGU
+officials; Art. II, Sec. 25; Art. X, Sec. 2).
+6
+Allows legislators to alter fund use after the budget; see also
+Art. VI, Sec. 14(3).
+Legislators' inhibitions (Art. VI, Sec. 14)
+No Senator or Member may personally appear as counsel before
+any court or tribunal. "Appearance" means formal advocacy, not
+merely being present. A law firm is a separate juridical person but
+the ban cannot be evaded indirectly (Puyat v. De Guzman:
+withdrew appearance but bought shares to appear as
+shareholder; invalid). Term vs tenure: term is the fixed period (6
+years for a Senator), tenure is actual incumbency. The lecturer's
+view: the prohibition runs with tenure (it protects the right to earn
+a living after leaving office).
+3   Appointments, Synchronization & Local
+Units
+Art. VII, Sec. 16: six categories of presidential
+appointments
+
+--- PAGE 5 ---
+Political Law Review | Study Guide
+Page 5
+Appointee
+Confirmation
+1. Heads of executive departments
+(Cabinet)
+Confirmation by
+Commission on
+Appointments (CA)
+required
+2. Ambassadors, other public
+ministers, consuls
+CA confirmation required
+3. AFP officers from colonel/naval
+captain up
+CA confirmation required
+4. Other officers whose appointments
+the Constitution vests in the President
+(e.g. constitutional commissions)
+CA confirmation required
+5. All others not otherwise provided by
+law (e.g. NLRC commissioners)
+No CA confirmation
+(Sarmiento v. Mison)
+6. Those he is authorized by law to
+appoint
+No CA confirmation;
+Congress may vest lower
+officers in the President
+alone, courts or
+department heads
+Case
+Facts → Doctrine
+Bautista v.
+Salonga
+CHR Chair is not among those CA confirms.
+Soriano v. Lista;
+Caballero v.
+Sandiganbayan
+Coast Guard officers moved from the AFP to a
+civilian department (DOTC) no longer need CA
+confirmation for promotion. But Caballero
+clarifies that they remain members of the
+armed forces (subject to Articles of War,
+Sandiganbayan jurisdiction); Lista only
+removed the confirmation requirement.
+Datu Abbas Kida v. Senate: synchronization of ARMM
+elections
+Problem. Local terms are 3 years (Art. X, Sec. 8); ARMM terms did
+not match national elections (first local election 1992, then every 3
+years, a 1-year gap with national polls). A law synchronized ARMM
+elections with the 2010 national elections, The statute let the
+President appoint officers-in-charge.
+Question
+Held
+Is appointing OICs to
+elective posts
+absurd?
+No. When a governor dies, a vice-governor
+succeeds and a board member moves up;
+this has always been allowed by the LGC.
+What authority lets
+the President
+appoint?
+Even if the synchronization law is silent, it
+fits the fifth category of Sec. 16: "those not
+otherwise provided by law".
+Is a plebiscite
+needed to amend the
+organic act?
+No. Only if the amendment changes the
+region's political structure (Art. X, Sec. 18);
+synchronizing elections does not.
+Was the clause
+requiring a 2/3 vote
+of each House to
+amend the law valid?
+Unconstitutional. Congress is not a
+continuing body; one Congress cannot
+bind a later one. A supermajority barrier
+gives the law an "irrepealable" character,
+even if a higher vote could still repeal it.
+Creating local government units (Art. X, Sec. 10)
+No unit may be created, divided, merged, abolished or have its
+boundaries substantially altered except per Local Government Code
+criteria and a plebiscite in the political units directly affected.
+Thresholds in the notes:
+Unit
+Requirements
+Barangay
+(LGC
+385-386)
+Law or ordinance, plebiscite. 2,000 inhabitants
+(5,000 in Metro Manila, metropolitan areas,
+HUCs); territory by metes and bounds; island
+contiguity exception; indigenous-community
+exception.
+Municipality
+(441-442)
+Act of Congress + plebiscite. All of: PHP 2.5M
+average income (last 2 years, 1991 prices),
+25,000 inhabitants, 50 km2 contiguous territory
+(not needed for island municipalities).
+Province
+(460-461)
+Act of Congress + plebiscite. PHP 20M income
+and either 250,000 inhabitants or 2,000 km2;
+island exception (Navarro v. Ermita).
+Component
+city (450, RA
+11683)
+PHP 100M locally generated income (2000
+prices) plus 150,000 inhabitants or 100 km2; or
+alternative PHP 400M (2012 prices) route with
+100,000 inhabitants or 100 km2, thresholds rising
+5% every 3 years.
+Highly
+urbanized city
+(452-453)
+200,000 inhabitants and PHP 50M income (1991
+prices); President declares status; plebiscite.
+Who votes in the plebiscite? (Umali v. COMELEC; Tan v.
+COMELEC; Del Rosario v. COMELEC)
+Whole units economically or politically affected. A component
+city becoming an HUC (independent of the province): the entire
+province votes, because the province loses territory and IRA
+share. Dividing Palawan into 3 provinces: all of Palawan, but
+Puerto Princesa (an HUC, independent of the province) is not
+included. Bar-style point: also test whether the original unit would
+fall below the statutory minimum.
+Case
+Facts → Doctrine
+Aquino v.
+COMELEC
+A province lawfully created is automatically
+one legislative district (Art. VI, Sec. 5).
+Dividing it into two districts needs a law but no
+plebiscite (Art. X, Sec. 10 covers local units,
+not districts) and does not need the
+250,000-population or 2,000 km2 thresholds
+(those are alternatives for creating provinces).
+A city is not automatically a district unless it has
+250,000 inhabitants.
+Province of Sulu
+v. Medialdea
+BARMM Organic Law was ratified by majority
+of votes of all five provinces, but Sulu voted
+no. Held: Sulu is not part of BARMM; only units
+that voted yes are included (Art. X, Sec. 18).
+Ali v. COMELEC
+(2026, as cited)
+Sulu's 5 parliamentary seats were
+redistributed. SC presumed parliamentary
+districts valid. Lecturer doubts the Organic Law
+authorizes creating legislative districts and
+flags the delegation question for study.
+Sema v.
+COMELEC
+The law letting the BARMM legislature create
+provinces and cities is unconstitutional (they
+may become legislative districts, which only
+Congress can create). Creating municipalities
+and barangays is valid.
+4   Legislative Encroachment on the
+Judiciary
+Rule. Congress may define, prescribe and apportion the jurisdiction
+of courts (Art. VIII, Sec. 2) but cannot touch the SC's Art. VIII, Sec. 5
+jurisdiction. Once jurisdiction is conferred, Congress cannot interfere
+with how the court exercises it (rule-making, writs, procedure). The
+SC alone makes rules on pleading, practice, procedure, admission to
+
+--- PAGE 6 ---
+Political Law Review | Study Guide
+Page 6
+the practice of law, the Integrated Bar and legal aid (Art. VIII, Sec.
+5[5]), and these rules may not diminish, increase or modify
+substantive rights.
+Case
+Facts → Doctrine
+Carpio-Morales
+v. CA (Nov 2015)
+Ombudsman (OMB) disciplined Mayor Binay
+over the parking building. The CA issued an
+injunction. RA 6770 Sec. 14 par. 1 said only the
+SC may enjoin the OMB. Held: Congress may
+confer jurisdiction but cannot limit the CA's
+ancillary writs; par. 1 is ineffective (not
+unconstitutional) unless the SC adopts it. Sec.
+14 par. 2 / Sec. 27 (appeals to the SC by Rule
+45 certiorari) unconstitutional: it expanded SC
+appellate jurisdiction without the Court's advice
+and concurrence (Fabian v. Desierto).
+In re: Cunanan
+The Bar Flunkers Act lowered passing grades.
+Struck down: it altered a judgment of the Court
+(bar results) and violated separation of powers.
+Pimentel v.
+Legal Education
+Board (2019)
+The LEB is valid under police power in
+regulating legal education, but not the practice
+of law (SC alone). (1) LEB may run PhilSAT; it
+cannot make it mandatory for law school
+admission (academic freedom to choose who
+to admit). (2) May require teachers to hold a
+master's degree? Notes record both "yes" and
+"unconstitutional"; the Court struck it down on
+academic freedom (who shall teach). (3)
+Mandatory legal apprenticeship in curricula:
+unconstitutional, practice of law. (4) MCLE
+rules: unconstitutional, because they govern
+lawyers. Result: the SC created CLEP. Bar 2014
+tested this.
+Maynilad v.
+Contractors
+Board (PCAB)
+A foreign firm was denied accreditation under a
+Filipino-only rule justified by Art. XII, Sec. 14.
+Held: the rule was invalid because only natural
+persons "practice" a profession; Congress may
+allow aliens to practice professions but not the
+practice of law (SC alone, Art. VIII, Sec. 5[5]).
+Estipona v.
+Lobrigo
+A law barring plea bargaining for drug cases is
+unconstitutional: plea bargaining is part of
+procedure.
+Sayre v. Xenos
+DOJ guidelines on plea bargaining are valid:
+internal rules for prosecutors only.
+People v.
+Montierro
+A prosecutor refused to plea bargain citing
+DOJ guidelines; the judge simply adopted the
+refusal. SC: wrong. The judge must make an
+independent assessment. No double jeopardy
+because there was no valid plea or arraignment
+yet. Requisites of jeopardy: competent court,
+valid complaint, valid plea/arraignment,
+dismissal/conviction/acquittal without the
+accused's consent.
+Mendoza v.
+People
+SSS amnesty for delinquent employers
+covered those who paid within 6 months. A late
+payer raised equal protection. SC: the deadline
+is a valid distinction; changing it would be
+judicial legislation.
+Appreciation of
+evidence
+Strictly judicial (rules on chain of custody are
+about evidence handling). Congress may set
+evidentiary rules by law (e.g. treason's
+two-witness rule).
+The condonation doctrine
+Pascual v. Provincial Board (1959): re-election of an official is
+condonation of administrative offences from the previous term,
+because the electorate already knew. It never covers criminal
+liability. Aguinaldo v. Santos (1992) applied it. Carpio-Morales v.
+CA abandoned it (no basis in law, borrowed from America and
+abused by politicians) but only prospectively.
+When does condonation still apply? (Carpio-Morales; Crebelio; Gonzaga; M
+Offence before
+re-election
+Re-election on or
+before 2013 (before
+Apr 12, 2016)
+Doctrine applies even
+if the complaint is
+filed later
+Re-election after the cutoff
+No condonation: offence continues
+Nov 2015: main decision. April 12, 2016: finality. Last re-election covered:
+2013. Ombudsman v. Vergara: re-election need not be to the same office as
+long as it is the same <b>body politic</b> (e.g. mayor to district
+representative that includes his municipality).
+• Illustration (Binay): built the parking building in his first term,
+re-elected, charged in the second. Under Pascual he would be
+forgiven; after Carpio-Morales, only for pre-cutoff elections.
+• Note: the lecturer corrected himself on Nov 3: same body politic,
+not the same constituency, is the test.
+Party-list vacancy (RA 7941) and special election
+Each party-list must submit at least 5 nominees. If a
+representative dies, the next nominee in order takes the seat; if
+the list runs out, the party may nominate another. For other
+vacancies, a special election needs a law; a pending question
+(Hagedorn v. COMELEC, 2022 Bar) is whether a COMELEC
+certification of the vacancy is required. Lecturer: answer by the
+wording of the question.
+5   Appropriations
+Implied limits and constitutional limits
+Two implied limits
+1. Public purpose
+2. Amount is determinate or
+determinable
+"Not exceeding PHP 5M": determinable (a cap). "At least PHP 5M": not
+determinable, so invalid. Pascual v. Secretary of Public Works: public funds
+cannot build roads in a private subdivision even if later donated. Young v.
+City of Manila; Albano v. Hernando: sidewalks in private developments,
+same rule.
+Provision
+Rule / case
+Art. VI, Sec.
+29(1)
+No money paid out of the Treasury except under
+an appropriation made by law. Abaya (as noted in
+class): a bidding award for license plates had no
+appropriation behind it. The GAA is not
+self-executing: funds are released only as
+revenue is earned.
+Art. VII, Sec.
+22
+President submits the budget (expenditures and
+sources of financing). Expenditures must be
+matched by projected revenue (taxes, dividends,
+loans, grants, one-time asset sales); a deficit
+means trouble. A legislator may identify district
+needs at the budget preparation stage (Belgica),
+not after enactment.
+Art. VI, Sec.
+24
+Appropriation, revenue, tariff, debt bills originate
+in the House; the Senate may amend, even by
+substitution (Tolentino).
+
+--- PAGE 7 ---
+Political Law Review | Study Guide
+Page 7
+Provision
+Rule / case
+Sec. 25(1)
+Congress may not increase the President's
+recommended appropriations. Lagman v.
+Congress: congressional increases in
+unprogrammed appropriations (contingent
+spending authority) pushed the 2024 total above
+the proposal: unconstitutional. Belgica too.
+Sec. 25(2)
+anti-rider
+No provision unless it relates specifically to a
+particular appropriation. Garcia v. Mata: AFP
+retirement provisions slipped into the AFP GAA:
+rider, void. Related: Art. VI, Sec. 26(1) (one
+subject, in the title).
+Sec. 25(3)
+Congress' own appropriations follow the same
+procedure (no special deal).
+Sec. 25(4)
+special appro
+priations
+Must state purpose and be supported by funds
+certified available by the National Treasurer or
+by a revenue measure raised in the bill. (Not
+needed for special elections for President and
+VP, Art. VII, Sec. 10.)
+Sec. 25(5)
+transfers
+No law may authorize transfer of appropriations.
+Exception: the President, Senate President,
+Speaker, Chief Justice and heads of
+constitutional commissions may be authorized by
+law to augment items in their own offices from
+savings.
+Sec. 25(6)
+discretionary
+funds
+Only for public purposes, supported by vouchers,
+subject to guidelines. Not inherently bad
+(intelligence, calamity, contingency funds give
+the Executive flexibility); the risk lies in who holds
+them.
+Sec. 25(7)
+reenactment
+If no new GAA is passed by year end, the
+previous GAA is reenacted until a new one
+passes.
+Sec. 29(2), (3)
+No public money for religious sects (exception:
+chaplains in the military, penal institutions,
+orphanages, leprosaria). Special taxes form a
+special fund used only for that purpose; balance
+goes to the general fund (Pimentel v. PhilHealth:
+moving PhilHealth's surplus to Malacañang
+unconstitutional).
+Gonzales v. Macaraig and Bolinao v. Valencia: the item
+veto
+• Item veto (Art. VI, Sec. 27[2]): the President may veto items of
+appropriation, but not conditions attached to an item. Bolinao v.
+Valencia: Macapagal vetoed a condition (no TV stations where
+commercial ones exist) but kept the funds: invalid.
+• Gonzales v. Macaraig: President Aquino's partial veto of GAA
+conditions on savings transfers. Two conditions in the GAA: (1)
+savings cannot be used for projects the legislature had
+disapproved (e.g. A, B, C each PHP 10M; the President may not
+fund B if Congress left it out: that is making law); (2) savings
+cannot top up an amount Congress reduced (proposed PHP 1B,
+approved PHP 500M: cannot complete it from savings). Authority
+to augment should be in a separate law, not a rider.
+Araullo v. Aquino: DAP (impoundment vs transfer)
+What the President may do with funds the GAA already appropriated
+Impoundment (reject project AND
+withhold its money)
+Valid only if the GAA authorizes it
+(e.g. 3rd-quarter revenue shortfall)
+Scrap project A, use its money for
+new project B
+Not impoundment: creates a new
+law item. Unconstitutional
+Faithful-execution duty (Art. VII, Sec. 17; Saguisag): the President cannot
+refuse to enforce an appropriation, which would amount to repealing it.
+Case
+Facts → Doctrine
+Requisite 1:
+savings
+Only savings (unspent after the item was
+completed or abandoned, vacant-position
+salaries) may be transferred. PHP 1M item
+spends PHP 800k: PHP 200k saved. DAP treated
+amounts as savings at the start of the fiscal year:
+flawed. Savings need prior certification by the
+National Treasurer.
+Requisite 2:
+same office
+No cross-border transfer: Executive savings
+cannot go to Congress or constitutional
+commissions (DAP gave PHP 50M to the Senate).
+Within the Executive, DND to DepEd is fine.
+Requisite 3:
+augmentation
+only
+Savings fill a deficiency in an existing item (e.g.
+classrooms cost more due to extraordinary
+inflation). They cannot create new items or
+upgrade scope (a penthouse and pool).
+Nazareth v.
+Villar
+DOST magna carta (mid-year) promised salary
+increases in the next GAA. A regional director
+paid the increase now from existing funds.
+Invalid: savings, same office satisfied, but there
+was no existing item to augment. Notice of
+disallowance upheld.
+Doctrine summary (Araullo)
+The Court held DAP unconstitutional, but under operative fact
+the disbursements already made remained legally effective (see
+Part 14). The notes summarize the limits as "11 constitutional
+limitations + 2 implied limitations (public purpose;
+determinate/determinable amount)".
+6   Delegation of Legislative Power
+Delegata potestas non potest delegari. What the law shall be can
+never be delegated; how the law shall be enforced can. Reason for
+delegation: expediency, the key word of administrative law.
+Two tests (both must be met: Pelaez v. Auditor General)
+Completeness test: essential terms
+and conditions are in the law;
+delegate only implements
+Sufficient standard test:
+parameters guide the delegate so it
+"does not run riot"
+Failures: Belgica (Malampaya Fund and the presidential social fund, use
+"as he may determine": very generous, dangerous). Ynot v. IAC (carabeef
+disposal "as he may deem fit"). Mnemonic from the lecture: (A)LING TEPLA.
+Permissible
+delegation
+Content
+Tariff (Art. VI, Sec.
+28[2])
+Congress may authorize the President, within
+limits, to fix tariff rates, quotas, wharfage
+dues. Flexibility clause. Akbayan v. Aquino:
+tariff treaty negotiations, executive privilege
+upheld.
+Emergency (Art.
+VI, Sec. 23[2]; Art.
+XII, Sec. 17)
+See below.
+
+--- PAGE 8 ---
+Political Law Review | Study Guide
+Page 8
+Permissible
+delegation
+Content
+People at large
+Plebiscite and referendum; initiative and
+referendum.
+Local government
+Police power, eminent domain, taxation.
+Administrative
+bodies
+Rule-making and adjudication; also grants of
+franchises (LTFRB certificate of public
+convenience; RCPI; Hontiveros v. TRB).
+Emergency powers
+Art. VI, Sec. 23(2): in war or other national emergency, Congress
+may, by law, authorize the President for a limited period and under
+restrictions to exercise powers necessary and proper for a declared
+national policy. They end by the stated period, by withdrawal by
+resolution, or upon the next adjournment. Art. XII, Sec. 17: in
+national emergency, the State may temporarily take over or direct
+privately owned public utilities or businesses affected with public
+interest; not self-executing.
+• David v. Arroyo: the President can proclaim a state of national
+emergency, but a proclamation does not grant new powers.
+"State" is not "President". A law is needed.
+• Congress decides independently whether an emergency exists
+(political question); the President's proclamation is not a
+prerequisite. An example from class: serious EDSA delay
+disrupting goods, or a housing emergency asked for 6 years,
+which is not "limited".
+• Resolutions never become law; only bills do. NARS Partylist v.
+Executive Secretary: joint resolutions need not follow the
+three-readings and presentment rules applied to bills; that rule is a
+House rule, not a constitutional one.
+Case
+Facts → Doctrine
+Araneta v.
+Dinglasan
+An emergency law was passed for President
+Quezon with no period. After Quezon died,
+President Quirino issued EOs under it;
+Congress tried to repeal it. A repeal bill would
+be vetoed and need 2/3 to override. SC:
+absurd; an emergency law can be withdrawn
+by simple resolution of Congress (the
+Constitution itself says "by resolution").
+"Next adjournment" and sessions
+Regular session A
+(4th Monday of July
+start; Art. VI, Sec. 15)
+Recess (special
+session possible,
+President's call)
+Regular session B
+Emergency power
+law passed in A
+A special session in
+the recess does not
+end it
+Ends at next adjournment
+of regular session B
+(unless withdrawn sooner)
+Regular session: Congress may legislate on anything, bound only by
+organic limits (equal protection, three readings, etc.). Special session:
+limited to subjects in the President's call; calling it is a political question
+(Pimentel v. Congress, PhilHealth).
+Regular vs ad interim appointments (Art. VII, Sec. 16[2])
+Regular
+Ad interim
+When
+made
+Congress in session
+(regular or special)
+During recess
+Effectivity
+Not until CA confirms
+Immediately effective
+Nature
+Permanent
+Permanent
+Ends
+Disapproval (never took
+effect) or bypass
+Disapproval by CA, or
+the next adjournment of
+Congress
+Regular
+Ad interim
+Case/exam
+ple
+Jesse Robredo then Mar
+Roxas: Roxas waited for
+confirmation
+Bautista (COMELEC
+chair) was appointed
+during recess and could
+act at once; Matibag v.
+Benipayo: ad interim is
+not "acting"; it is a
+permanent appointment
+• Bypassed: CA convenes but does not act, or Congress adjourns.
+The appointee stays until the next adjournment; the President may
+reappoint the same person (no ban).
+• Guevarra v. Inocentes: "next adjournment" can be that of an
+intervening special session. In emergency powers, "next
+adjournment" means the next regular session. Different concept,
+same words.
+• Acting appointments (e.g. Vinz Dizon) need no CA confirmation.
+Pimentel v. Executive Secretary: the President cannot be
+compelled to convert acting to regular appointments.
+7   People at Large, Local Government &
+Term Limits
+Plebiscite vs referendum
+Plebiscite
+Referendum
+Who
+votes
+Registered voters only
+Even non-voters (class
+anecdote: a 17-year-old
+joined a Marcos-era
+referendum)
+Subject
+Constitutional
+amendments,
+creation/merger of local
+units, metropolitan units,
+autonomous regions
+National matters of
+importance without
+political-structure effect
+(e.g. same-sex marriage
+policy)
+Effect
+Conclusive on
+government
+Persuasive only
+• Express plebiscite instances: Art. XVII, Sec. 4 (amendments);
+Art. X, Sec. 10 (local units); Art. X, Sec. 11 (metropolitan units:
+members stay autonomous; FEJODAP v. MMDA upheld the unified
+picketing system); Art. X, Sec. 18 (organic act of an autonomous
+region).
+• Referendum references: Art. XVI, Secs. 1-2 (flag, anthem);
+foreign bases (Congress may require); Art. VI, Sec. 1 (initiative and
+referendum reserved to the people).
+Initiative (R.A. 6735) with Art. VI, Sec. 32
+Type
+Rule
+Initiative on
+laws
+One petition, one subject (stated in the title). A
+proposition may repeal a law. Indirect initiative:
+a people's organization lobbies Congress. No
+repeal of a law passed on an emergency basis
+until 90 days after. The 10% of registered voters
+threshold (Sec. 32).
+Initiative on
+ordinances
+One petition may hold several propositions
+within the council's competence. The
+Sanggunian cannot touch an approved
+ordinance within 1 year and may repeal only
+after, with time limits; lecturer calls this
+"potentially useless".
+Initiative on
+constitutional
+amendments
+The third procedure is held ineffective (Justice
+Carpio's anti-dynasty petition was an effort to
+revive these provisions).
+Local government (Art. X)
+
+--- PAGE 9 ---
+Political Law Review | Study Guide
+Page 9
+• Five categories of local units; local autonomy (Sec. 2) includes
+fiscal autonomy (Pimentel v. Aguirre) but not freedom from COA.
+Congress enacts the LGC (Sec. 3). The President exercises
+general supervision (Sec. 4): ensure units act within their powers,
+not control (review, modify, annul).
+• Decentralization is devolution of administration, not of power
+(Mangune v. Ermita). Kinds: political, administrative, fiscal,
+policy-making.
+• Delegated powers: police power (general welfare clause, LGC
+Sec. 16), eminent domain (Sec. 19, even barangays), taxation. An
+ordinance cannot amend or defeat a statute.
+Case
+Facts → Doctrine
+Social Justice
+Society v.
+Atienza
+Manila ordinance dismantling the Pandacan oil
+depots: the Energy Secretary could not control
+the city under general supervision, so the
+ordinance stood (ordinance and DOE
+jurisdiction are separate; supervision, not
+control).
+Magtajas v.
+Pryce
+CDO ordinance banning gambling conflicted
+with PAGCOR's statutory authority: invalid.
+Batangas CATV
+v. CA
+A province cannot exclude NTC's statutory
+regulatory authority over cable TV.
+Anti-Tobacco
+(illustration)
+A national law bans sales within 100m of
+schools; an ordinance of 150m goes beyond
+the statute and is invalid. Lecturer's Bar
+practice tip: lobby LGU by LGU instead of
+risking a national challenge.
+Local fiscal autonomy (Art. X, Secs. 5-7)
+Section
+Rule / case
+Sec. 5
+Power to create own revenue sources and levy taxes,
+subject to Congress' guidelines. Taxation is not inherent
+in LGUs. Film Development Council v. Colon Heritage:
+Congress may limit but cannot nullify the benefit; the
+amusement-tax scheme gave with one hand and
+removed the means with the other: unconstitutional.
+Sec. 6
+Just share in national taxes, automatically released
+(ACORD v. Zamora). Mandanas v. Ochoa: "national
+taxes" include customs duties, not just BIR collections.
+The IRA percentage in the LGC cannot be changed by a
+GAA (Batangas v. Romulo).
+Sec. 7
+Equitable share in proceeds of national wealth in their
+area. Implementation is where abuse occurs.
+Term limits (Art. X, Sec. 8; Art. VII, Sec. 4; Art. VI, Secs. 4,
+7)
+Position
+Limit
+President
+6 years; no re-election at all. One who
+succeeded and served more than 4 years
+cannot run for President.
+Vice-President
+Max 2 consecutive terms; may run again
+after a break.
+Senators
+Max 2 consecutive terms.
+District / party-list
+representatives;
+local officials
+(except barangay)
+Max 3 consecutive terms; after a break, a
+fresh set. Applies to the representative, not
+the party-list organization.
+Three questions for any term-limit problem
+1. Was there an
+interruption?
+2. Voluntary or
+involuntary?
+3. Voluntary = counted;
+involuntary = term not
+counted, count restarts
+Voluntary renunciation does not interrupt service (e.g. a Senator who
+accepts a Cabinet post forfeits his seat, which is voluntary). Time of an
+<b>involuntary</b> interruption (by operation of law) is not counted.
+Case
+Facts → Doctrine
+Montebon v. CA
+A vice-mayor in his 3rd term succeeds as
+mayor when the mayor dies. Succession is
+involuntary: that term is not counted, so he
+may run again for vice-mayor and has 3 fresh
+terms after the next.
+Socrates v.
+COMELEC;
+Mendoza v. De
+Leon
+A governor who finished 3 terms may run in a
+recall election after the 1-year gap (involuntary
+break). A recall term is not a full term. If the
+recalled official wins, he is eligible for 2 more
+terms (the first counts); the recall winner is not
+credited a full term.
+Ouster by
+election protest
+(class
+hypothetical)
+A candidate ousted by an election protest
+during his 3rd term is not treated as having
+served it (involuntary interruption), so he may
+run again. The protest winner served only part
+of a term: not counted.
+Latasa v.
+COMELEC
+A municipality converts to a city during the
+mayor's 3rd term. Same territory, same
+constituency, so the first city election is not a
+fresh start.
+Naval v.
+COMELEC
+(2014; Bar 2018)
+Provincial board member served 3 consecutive
+terms; reapportionment moved 8 municipalities
+out and added others. Still barred from a 6th
+term: the limit attaches to the position and the
+person.
+Carpio-Morales
+(preventive
+suspension)
+A preventive suspension of 6 months in the 3rd
+term is not an interruption: he still holds the title
+and merely cannot exercise powers.
+Tallado v.
+COMELEC
+A governor dismissed by the Ombudsman
+(immediately executory) lost the office; the
+vice-governor succeeded (involuntary
+interruption). Later exonerated and reinstated;
+eligible to run again. Lecturer dislikes the case
+(collusion risk: suspend then reinstate).
+Quick examples
+District representative has served 2 terms, skips one election and
+enters as a party-list nominee: barred in the next election either
+as district or party-list (the limit follows the House seat,
+Lico-line). A representative who dies two weeks after filing his
+COC cannot run: no longer alive.
+8   Administrative Law
+Core idea: expediency. Administrative bodies primarily enforce the
+law; many also exercise quasi-legislative (rule-making) and
+quasi-judicial (adjudication) powers. The CHR has neither (Cariño v.
+CHR; Simon v. CHR: it cannot issue cease-and-desist or restraining
+orders). It may make internal rules and cite for contempt (Art. XIII,
+Sec. 18), but contempt is exercisable only in connection with
+adjudication.
+
+--- PAGE 10 ---
+Political Law Review | Study Guide
+Page 10
+Case
+Facts → Doctrine
+Guevara v.
+COMELEC
+Columnist alleged irregularities in COMELEC's
+purchase of election paraphernalia. Contempt
+cannot be based on a purely administrative
+matter: invalid.
+Bedol v.
+COMELEC
+Canvassing is administrative, but once it led to
+an investigation of fraud it became
+quasi-judicial; contempt valid.
+Requisites of valid rule-making
+Four requisites
+1. Authorized (Constitution,
+delegation, or power of control)
+2. Within the delegated authority
+(not ultra vires)
+3. Properly promulgated (published
+if binding / penal)
+4. Reasonable (substantive due
+process, equal protection)
+Item
+Content
+Qualified political
+agency (Villena v.
+Secretary of
+Interior)
+Acts of department heads are presumptively
+acts of the President. Province of Pampanga
+v. Romulo (citing Araneta v. Gatmaitan): a
+statute authorized the Secretary to regulate
+trawl fishing but the President issued the EO;
+valid under the power of control. The
+President may do what his Secretary may,
+"with even greater efficacy".
+Limit: ex officio
+board members (
+Manalang-Demigil
+lo v. TIDCORP;
+NPC Board v.
+COA)
+Cabinet secretaries sitting ex officio by law
+are not alter egos designated by the
+President, so they could not reorganize
+TIDCORP through a board resolution or count
+their vote as the Budget Secretary's approval.
+TIDCORP v. CSC
+A statutory exemption from CSC rules
+prevails over CSC rules. Rules cannot
+supersede statute.
+Fermin v.
+COMELEC
+COMELEC added a ground to Sec. 68 and a
+"not later than 5 days after deadline" qualifier
+to Sec. 78 (25 days from filing a COC). Both
+ultra vires. Also: adding a 4th ground
+(withdrawal by the party) to party-list
+substitution was ultra vires.
+Constitutional
+sources
+COMELEC: Art. IX-C, Sec. 2(1). COA: Art.
+IX-D, Sec. 2(2) (the only body with express
+quasi-legislative authority to define audit
+scope). CSC: Art. IX-B/C, Sec. 3. All
+Commissions: Art. IX-A, Sec. 6 (rules of
+procedure that do not diminish, increase or
+modify substantive rights).
+Publication and registration
+Topic
+Rule
+Legislative rules
+Binding; need publication (and filing with UP
+ONAR). Penal rules: (1) law makes the violation
+punishable, (2) law prescribes the penalties, (3)
+rule published.
+Interpretative
+rules
+Persuasive only; no publication required.
+Uber / LTFRB
+fine
+PHP 1M a month penalty was invented without
+statutory basis: invalid, regardless of
+"reasonableness".
+Topic
+Rule
+Registration
+with ONAR
+Mere publication is not enough; unregistered
+rules are unenforceable and estoppel does not
+apply (even an SEC rule applied for 15 years).
+Villanueva v.
+JBC
+JBC's 5-year-experience criterion for
+first-level judges. The Constitution and law fix
+objective qualifications; the JBC may assess
+subjective ones (competence, probity,
+independence). ONAR rules apply to
+administrative bodies, not to the JBC. Judge
+lost but JBC was told to publish its rules.
+Reasonableness
+Substantive due process (promotes public
+interest, reasonably necessary, not unduly
+oppressive) and equal protection (substantial
+distinction, germane to purpose, applies
+equally). Illustrations: a full-time pharmacist on
+duty is reasonable; a full-time lawyer in
+pharmacies is not. GMA v. SEC: unreasonable
+capital-stock fees (PHP 1B/stock, 1/4 payable).
+Adjudication and due process
+• Valid quasi-judicial power: jurisdiction conferred by law and due
+process. Notice is indispensable; a trial-type hearing is not
+(position papers, summary proceedings, as in labor cases).
+• Art. VIII, Sec. 14 (decisions must state facts and law) is for
+courts; Ang Tibay guidelines apply to quasi-judicial bodies.
+• Preliminary investigation (PI) is an administrative determination
+of probable cause, not adjudication: not appealable by Rule 43
+(review by Rule 65 certiorari); Santos v. Go; Estrada v.
+Ombudsman: Ang Tibay rights (e.g. getting co-respondents'
+counter-affidavits) do not apply. Violating a PI right granted by
+law, however, does violate the accused's due process.
+• Constitutional commission decisions: decided by majority vote
+of all members within 60 days; certiorari to the SC within 30 days
+(Art. IX-A, Sec. 7); CSC cases go by Rule 43 to the CA (note: the
+transcript lumps CSC with others).
+• SC disciplinary power over judges (Art. VIII, Secs. 6, 11):
+administrative only. Criminal cases can be filed against judges in
+regular courts (Miro v. Garcia; ORAP v. Sandiganbayan; Maceda
+v. Ombudsman): the OMB must refer the administrative aspect to
+the SC. Andal v. CSC / Ampong v. CSC: the SC has jurisdiction if
+the complaint is filed when the person is already in the judiciary.
+Ramiscal v. Sharia clerk: the SC did not take jurisdiction since the
+fraud was in the clerk's separate civil registrar role (CSC).
+Prior resort, primary jurisdiction, exhaustion
+Doctrine
+Content
+Prior resort /
+primary
+jurisdiction
+Where an administrative body and a court (or
+two bodies) have concurrent jurisdiction, go
+to the body first. Whoever acquires
+jurisdiction first keeps it to the exclusion of
+others until final adjudication. Not waivable or
+subject to estoppel. Example: administrative
+cases against public school teachers
+(Education Secretary, CHED, Board of
+Regents, Ombudsman, CSC).
+Exhaustion of
+administrative
+remedies
+File first with the agency; skipping it means
+dismissal for no cause of action. Rooted in the
+President's power of control, but not
+absolute: required only when required by law
+(Araneta v. Gatmaitan; Angeles v. Gaite;
+Moran v. OP). Exceptions: no plain, speedy
+and adequate remedy; small collections;
+where the law provides appeal elsewhere.
+
+--- PAGE 11 ---
+Political Law Review | Study Guide
+Page 11
+9   Economic Provisions (Art. II, Secs. 19-20;
+Art. XII)
+Theme: "Filipino First". Art. II, Sec. 19: a self-reliant, independent
+national economy effectively controlled by Filipinos; Sec. 20: private
+sector recognized, with incentives for needed investment. These are
+not self-executing (Espina v. Zamora upheld retail trade
+liberalization over the earlier nationalization law, Ichong v.
+Hernandez: foreign capital can strengthen, not defeat,
+independence).
+Topic
+Rule / case
+Qualified
+Filipino
+corporation
+At least 60% Filipino-owned. Gamboa v. Teves
+and Roy v. SEC (asked twice in the Bar): the 60%
+applies to voting shares and requires full
+beneficial ownership so Filipinos actually control.
+Narra Nickel v. Redmont: the control test may be
+applied together with the grandfather test.
+Sec. 2:
+natural
+resources
+Owned by the State; only agricultural lands may be
+alienated. Exploration, development, utilization
+under full State control (State is not the President;
+he needs a prior law). Methods: direct undertaking,
+co-production, joint venture, or production-sharing
+with Filipinos or 60%-Filipino corporations; 25
+years renewable once. Ocampo v. Arroyo (usually
+asked): the State may not make treaties giving
+foreigners such rights.
+Water
+Beneficial use is the measure for irrigation, supply,
+fisheries; marine wealth reserved to Filipinos;
+hydroelectric power is an exception where foreign
+participation is not precluded.
+Financial or
+technical
+assistance
+agreements
+Only for large-scale exploration of minerals,
+petroleum and mineral oils; personally signed by
+the President under terms set by law; reported to
+Congress within 30 days. La Bugal-B'laan v.
+Ramos: "service contracts" are still allowed if they
+meet these requirements (the word was dropped
+from the 1987 text). Tañon Strait: a service contract
+failing the requisites was struck down.
+Sec. 3:
+public lands
+Four classes: agricultural, forest or timber, mineral,
+national parks. Only agricultural land is alienable.
+Corporations: lease only, 25 years renewable once,
+up to 1,000 ha. Citizens: lease up to 500 ha;
+acquire up to 12 ha (purchase, homestead, grant).
+Reclassification needs a DENR certification that it is
+no longer for public use. Cruz v. DENR: ancestral
+domain is private property of indigenous
+communities, not public domain. Regalian doctrine
+with the exception for lands held since time
+immemorial (Pasig Rizal v. Republic, native title).
+Sec. 7:
+private
+lands
+Only to those qualified to hold public lands, except
+hereditary succession. Foreigners may own
+condominium units if the condominium corporation
+is a qualified Filipino corporation (foreign-owned
+units up to 40%). Aliens cannot register land in a
+Filipino spouse's name and claim an implied trust.
+If a foreigner sold to a Filipino later, past
+registration does not matter: look at current
+ownership. Fullido v. Grilli; Keppel v. PNOC: a
+50+50-year lease surrendering all acts of
+ownership is an unconstitutional indirect transfer.
+Sec. 8
+A natural-born citizen who lost citizenship may
+hold private land (urban up to 1,000 sqm; rural up to
+1 ha); naturalized citizens do not qualify. Less
+important due to RA 9225.
+Topic
+Rule / case
+Secs. 9-10
+NEDA (headed by the President) plans. Congress
+may reserve investment areas to Filipinos (60% or
+more) on NEDA's recommendation. Foreign
+businesses are not prohibited; foreign nationals
+may be up to 40% of boards.
+Sec. 11:
+public
+utilities
+Franchises only for Filipinos or 60%-Filipino
+corporations; not exclusive; max 50 years; subject
+to amendment or repeal; foreign participation on
+the board limited to their proportion of capital; all
+executive and managing officers must be Filipino.
+Franchises originate in the House and the
+non-impairment clause does not protect them.
+Granting authority can be delegated (LTFRB
+certificates).
+Secs. 12-16
+12: preference for Filipino labor and goods. 13:
+trade on equality and reciprocity. 14: professions
+limited to Filipinos save as provided by law (but not
+the practice of law). 15: cooperatives agency. 16:
+private corporations by general law only; GOCCs
+by special charter if economically viable.
+Secs. 17-21
+17: emergency takeover (see David v. Arroyo). 18:
+State may establish vital industries and transfer
+utilities to public ownership with just compensation
+(e.g. hotels during Covid). 19: monopolies not per
+se unconstitutional; unfair competition and
+combinations in restraint of trade are (Gios-Samar:
+a joint bidding group was lawful). 20: independent
+central monetary authority (BSP): natural-born
+members, majority from the private sector. 21:
+foreign loans per law and the monetary authority
+(with Art. VII, Sec. 20: President contracts loans
+with prior concurrence of the Monetary Board,
+which reports quarterly to Congress).
+Land ownership by nationality
+Filipino citizen
+Qualified Filipino corp
+(60%)
+Natural-born, lost
+citizenship
+Foreigner
+Land: only by
+hereditary succession
+Condo unit: allowed
+(40% cap on units)
+Corporation leases up to 1,000 ha; citizen leases up to 500 ha and may buy
+up to 12 ha of public agricultural land.
+10   Police Power, Eminent Domain &
+Taxation
+Police power
+Eminent domain
+Taxation
+Purpos
+e
+Common good;
+the most
+pervasive power
+Public use
+(property is
+converted to
+something
+beneficial)
+Raise revenue
+for common
+good
+Scope
+Property and
+liberty
+Property only
+Property only
+Taking
+May be
+destruction
+alone (e.g.
+demolishing a
+collapsing
+building;
+firebreak
+apartments)
+Property must be
+put to public use
+(park, school)
+Money;
+government
+converts it to
+infrastructure
+
+--- PAGE 12 ---
+Political Law Review | Study Guide
+Page 12
+Police power
+Eminent domain
+Taxation
+Compe
+nsation
+None (altruistic:
+shared benefit)
+Just
+compensation
+Tangible: roads,
+services
+Delega
+tion
+LGUs (general
+welfare clause),
+government
+LGUs and private
+quasi-public
+corporations
+(Meralco, PLDT)
+Only to
+government and
+LGUs
+Constit
+utional
+anchor
+Substantive due
+process
+Art. III, Sec. 9; Art.
+XII, Sec. 18
+Art. VI, Sec. 28
+• All three are inherent in the State, legislative in character,
+indispensable for survival, and checked by the Bill of Rights.
+Eminent domain by LGUs needs an ordinance, not a resolution.
+• Police power test (intrinsic validity): lawful purpose (public in
+general, not a class) and lawful means (reasonably necessary and
+not unduly oppressive). Mosqueda v. Pilipino Banana Growers:
+aerial spraying ban had lawful purpose (environment) but was
+unduly oppressive (PHP 4M cost, 3 months to comply).
+Case
+Facts → Doctrine
+Small
+Landowners v.
+Agrarian Reform
+Payment in bonds instead of cash upheld:
+eminent domain was the tool for the
+police-power goal of land for the landless.
+Gaston v.
+Republic; Luz v.
+Araneta; Osmeña
+v. Orbos
+Sugar stabilization levy and the Oil Price
+Stabilization Fund: taxes used as implements
+of valid police power.
+More Power v.
+Panay Electric
+A new franchisee may expropriate its
+predecessor's equipment for the same public
+use; the delegation to a private corporation is
+valid.
+Republic v.
+Castellvi
+What counts as a "taking": entry under a
+lease is not, by itself, a taking.
+Just
+compensation is
+judicial
+Laws fixing compensation (NHA: lower of fair
+market value or assessed value; DAR rule that
+an unobjected valuation is final in 15 days)
+violate separation of powers. Courts may
+use statutory formulas (e.g. CARL Sec. 17) but
+must explain if not applied.
+Lung Center v.
+Quezon City
+Property tax exemption looks at actual use of
+each portion; leased portions are taxable.
+11   Health, Ecology, Family & Privacy
+Topic
+Rule / case
+Writ of
+kalikasan
+Remedy for enforcing Art. II, Sec. 16 (SC
+rule-making power under Art. VIII, Sec. 5[5]).
+Requisites: (1) existing or imminent
+environmental degradation backed by substantial
+evidence (speculation fails; e.g. a water
+company's pipes), (2) from a public or private
+act, (3) magnitude affecting 2 or more provinces
+or cities. One petitioner suffices (West Tower).
+Precautionary
+principle
+ISAAA v. Greenpeace (Bt talong): where scientific
+data is inconclusive, choose the least costly
+protective measures. The Dec 2015 decision was
+set aside on reconsideration as moot (field trials
+ended, permits expired). Stockholm principle:
+consider neighbouring States' environmental
+rights.
+Residents of
+Manila Bay v.
+MMDA
+Continuing mandamus to enforce a duty to clean
+up.
+Topic
+Rule / case
+Oposa v.
+Factoran;
+facial
+challenge
+Fundamental rights; facial challenges are not
+limited to speech.
+Imbong v.
+Ochoa (RH
+Law)
+Valid: mandatory family planning seminars
+(attendance only), PhilHealth accreditation
+incentive of 48 hours pro bono (not involuntary
+servitude). Struck: spousal consent dispensed
+(Art. II, Sec. 12; Art. XV, Sec. 1) and minors
+undergoing procedures without parental consent.
+Abortifacient (prevents fertilization) is allowed;
+abortion (expels a formed zygote) is illegal.
+SPARK v. QC: curfew for minors upheld under
+parens patriae.
+Privacy
+(Vivares v. St.
+Theresa's)
+Three zones: locational/situational, informational,
+decisional (cf. Roe v. Wade). Art. III, Secs. 2-3.
+12   Election Law
+Jurisdiction over contests (Art. IX-C, Sec. 2[2])
+Office
+Forum
+Regional, provincial, city
+officials
+COMELEC exclusive original; election
+contests
+Municipal officials
+RTC (appeal to COMELEC)
+Barangay officials
+MTC (appeal to COMELEC); courts of
+limited jurisdiction: decisions not
+appealable, certiorari only
+Senate / House
+Electoral tribunals (SET / HRET)
+President / VP
+Presidential Electoral Tribunal (PET)
+When COMELEC jurisdiction ends and the tribunal's begins (Reyes v. COM
+Proclaimed winner
+Took a proper oath
+(before the Speaker,
+in open session)
+Assumed office (term
+start, June 30)
+Reyes was proclaimed May 14 and
+took oath May 24 before term start
+Invalid: office not vacant, not the
+proper oath, so COMELEC kept
+jurisdiction
+Tribunal deadlines (post-Reyes): HRET/SET election protest and quo
+warranto: 15 days from June 30 (or from assumption if later). PET: protest
+30 days, quo warranto 10 days from proclamation. Lecturer's shorthand of
+"10 days" for SET differs from the published period.
+Qualifications and disqualifications
+Provision
+Rule / case
+OEC Sec. 12
+Insane or incompetent; final sentence for
+subversion, insurrection, rebellion; penalty over 18
+months; moral turpitude. Removed by plenary
+pardon or amnesty, or 5 years after serving
+sentence.
+LGC Sec. 40
+Moral turpitude or offence punishable by 1 year or
+more (within 2 years after serving); removed from
+office by administrative case; violating the oath of
+allegiance; dual citizens; fugitives; permanent
+residents abroad; the insane.
+
+--- PAGE 13 ---
+Political Law Review | Study Guide
+Page 13
+Provision
+Rule / case
+Sec. 68 disq
+ualification
+Election offences (vote-buying, terrorism,
+overspending, prohibited contributions, etc.) and
+permanent residence abroad. Blanco v. COMELEC:
+a disqualification for vote-buying in 1994
+(administrative) lasted only for that election.
+Ejercito v. COMELEC: overspending (counted all
+contributions, not just personal). The official
+remains a de jure incumbent until final; the
+vice-governor succeeds if ousted.
+Sec. 78
+deny due
+course /
+cancel COC
+Single ground: material misrepresentation. Must
+be (1) material (goes to eligibility) and (2)
+deliberate, with intent to deceive. Honest error fails
+(age written 55 but 65: not material if both are
+qualified). Romualdez v. COMELEC (residence, no
+intent to deceive). Lonzanida v. COMELEC
+(term-limit eligibility falsely stated). Jalosjos v.
+COMELEC (conviction with perpetual absolute
+disqualification). Filed within 25 days from the COC
+filing. If granted, the COC is void ab initio (he was
+never a candidate). Aratea v. COMELEC: with a
+green card the challenger may choose Sec. 68 or
+78.
+Sec. 69
+nuisance
+To mock the election or cause confusion by similar
+names. Marquez v. COMELEC: lack of money or
+party affiliation is not a basis. Votes for a nuisance
+candidate with the same surname go to the bona
+fide candidate (single-position race; Dela Cruz v.
+COMELEC, still valid under automation) but not for
+multiple positions (Aquino v. COMELEC), to avoid
+double-counting one ballot.
+Substitution (OEC Sec. 77)
+Rule: substitution requires a valid COC
+Grounds: death, disqualification,
+withdrawal
+Deadline: mid-day of election day
+Void COC (Sec. 78): no substitution
+Valid COC: substitute from same
+party
+Tagolino v. HRET (Richard Gomez/Lucy Torres): residence
+misrepresentation made Richard's COC void ab initio, so Lucy's substitution
+was invalid. Federico v. COMELEC: COMELEC kept withdrawal as a ground
+only until its own first deadline in December, which the lecturer says
+effectively amended the law; the wife's substitution after her husband's
+assassination failed.
+• En banc vs division (Art. IX-C, Sec. 3): election cases are decided
+in division, with motions for reconsideration to the en banc.
+Jalosjos: the en banc could act on its own because it was merely
+taking notice of a final judgment (administrative). Cerafica v.
+COMELEC: the validity of a COC (age claim) needs evidence (birth
+certificate), so a division must first decide.
+• Mangudadatu / Ejercito: in both Sec. 68 and 78 cases the
+vacancy is filled by succession; the old "second placer" rule no
+longer applies. A losing congressional candidate does not inherit
+the seat (special election under Art. VI, Sec. 9).
+Quo warranto and continuing qualifications
+Remedy
+Period / rule
+Sec. 68 petition
+From the last day for filing COCs until
+proclamation (COMELEC rule).
+Sec. 78 petition
+Within 25 days from filing the COC.
+Election quo
+warranto (OEC
+Sec. 253)
+Within 10 days from proclamation; grounds:
+ineligibility or disloyalty to the Republic.
+Remedy
+Period / rule
+After deadlines
+pass
+Qualifications are continuing. Check the
+tribunal's own exception first. Under Rule 66
+the Solicitor General sues; Republic v. Sereno
+discusses the one-year period (discovery vs
+accrual). Limkaichong v. COMELEC/HRET:
+citizenship may be challenged during tenure;
+once she was a member, the HRET was the
+proper forum.
+Party-list (RA 7941; Atong Paglaum; BANAT)
+Topic
+Rule
+Types
+National, regional, sectoral. Sectoral parties
+represent marginalized or underrepresented
+groups. Major parties may join only through
+separately registered sectoral wings.
+Nominees
+National and regional: bona fide members.
+Sectoral: member or a nonmember with a track
+record of advocacy. A man may sit in a women's
+party-list (Bar, J. Lopez). At least 5 nominees; one
+disqualified nominee does not disqualify the party if
+4 remain.
+Seat formula
+(BANAT)
+20% of House seats. A party with 2% of all
+party-list votes gets 1 seat. Max 3 seats per party
+(RA 7941). Second allocation: party votes divided
+by total votes (e.g. 250,000 / 10,000,000 = 2.5%)
+multiplied by remaining seats; 2-percenters take
+part. Not mandatory to fill every seat (Arraro: votes
+later invalidated still count in the denominator).
+Accreditatio
+n
+Once accredited, a party need only file a
+manifestation of intent each election. Philippine
+Guardians v. COMELEC: cancellation for failing to
+garner 2% in two elections is unconstitutional;
+failing to participate in two elections is allowed.
+Written consent of nominee is only an integrity
+measure. A rule disqualifying anyone who lost the
+last election was struck (Albano).
+Amores v.
+HRET
+A youth nominee was already 31. A representative
+who turns 30 during the term may finish it, but a
+new nomination needs age 25 to 30. Shifting
+parties/sectors during incumbency forfeits the
+seat (within 6 months of election: ineligible to
+represent the party). Abayon v. HRET: a party-list
+representative has the same rights, inhibitions and
+3-term limit as a district representative. Discipline:
+suspension or expulsion needs 2/3 of all Members;
+suspension up to 60 days (Art. VI, Sec. 16[3]).
+Legislators' salaries (Art. VI, Sec. 10; PHILCONSA v. Jimenez)
+An increase takes effect only after the full term of all Members
+who approved it. A raise passed in 2002 cannot apply before the
+post-2007 Congress because at least 12 Senators who voted for
+it remain in the 2005-2007 Congress. Tempering "shame"
+provisions: Sec. 12 (disclosure of business interests), Sec. 20
+(published annual accounts, COA audit).
+13   Incompatible Offices & Executive
+Prohibitions
+
+--- PAGE 14 ---
+Political Law Review | Study Guide
+Page 14
+Rule
+Content
+Art. VI, Sec.
+13
+(legislators)
+Incompatible office: a legislator who accepts
+another government office forfeits his seat (tenure
+ends, term continues). Forbidden office: an
+appointive office created, or whose emoluments
+increased, during his term; forbidden for the entire
+term he was elected to, even after resigning;
+elective offices are never forbidden. In a later term
+(re-election), it is merely an incompatible office.
+Liban v. Gordon: the PNRC chair was not "another
+office" because its functions are not governmental;
+on reconsideration the Court deleted the earlier
+ruling that the charter was unconstitutional but kept
+the result (PNRC is sui generis). Torres v. De Leon
+(PNRC employees under CSC).
+Art. VII, Sec.
+13(1)
+(President,
+VP, Cabinet,
+deputies)
+No other office or employment during tenure unless
+the Constitution permits. Funa v. Ermita: "holding"
+means performing the functions, appointed or
+designated; designating an Undersecretary as OIC
+of MARINA was invalid. Funa v. Agra: invalid. Civil
+Liberties Union v. Executive Secretary (still good
+law): exception requires (1) authorization, (2) ex
+officio, (3) primary relationship with the original
+office, (4) no additional salary. Betoy v. NPC
+upheld ex officio seats. Funa v. CSC / Duque (Bar
+2015): CSC chair on GSIS/PhilHealth/Pag-IBIG
+boards invalid; Art. VII, Sec. 13 covers executives,
+while commissioners are held to Art. IX-A, Sec. 2.
+Boy Scouts of the Philippines v. COA: VP Binay also
+headed the Boy Scouts, a body attached to DepEd;
+the challenge became moot when his term ended.
+Art. VII, Sec.
+13(2)
+nepotism
+The spouse and relatives within the 4th civil
+degree (consanguinity or affinity) of the President
+cannot be appointed to constitutional commissions,
+the OMB, or as Secretaries, Undersecretaries,
+bureau/office heads, including GOCCs. Does not
+cover Assistant Secretaries or the judiciary
+(lecturer: possibly because of JBC screening). CSC
+rules (3rd degree) have exclusions (physicians,
+soldiers, teachers, confidential staff). Having "rank
+of Secretary" does not make one a Cabinet
+member (In re Veloso: NLRC commissioner with CA
+rank is not a CA justice).
+Art. VII, Sec.
+14
+Appointments by an Acting President stay effective
+unless revoked by the elected President within 90
+days.
+Prohibited ("midnight") appointments (Art. VII, Sec. 15)
+The ban
+2 months before the
+next presidential
+election
+Election (2nd Monday
+of May)
+End of term (June 30)
+Ban begins ~March 10
+Allowed: temporary executive appointments if
+vacancy harms public service/safety, and
+judiciary appointments (De Castro v. JBC)
+Aytona v. Castillo: Garcia made about 350 appointments between Dec 9
+and 29 after losing to Macapagal. Midnight appointments are not per se
+invalid; Macapagal recalled them and the Court dismissed on political
+question grounds. SC vacancies: 90 days from vacancy (Art. VIII, Sec.
+4[1]); lower courts: 90 days from JBC list (Sec. 9).
+Case
+Facts → Doctrine
+Velicaria-Garafil
+v. Office of the
+President
+An appointment is complete only after: (1)
+President signs a written appointment, (2)
+sends it, (3) appointee receives it, (4)
+appointee accepts, all before the ban. Signed
+Mar 6, sent Mar 7, received Mar 12: invalid.
+Lacson v. Romero: no appointment to a post
+not vacant because the incumbent never
+accepted the transfer.
+Aguinaldo v.
+Aquino (JBC
+clusters)
+The JBC cannot split simultaneous or
+near-simultaneous vacancies in a collegiate
+court into separate clusters (it narrows the
+President's choice). One cluster, one larger
+list.
+14   Judicial Review & the Judiciary
+Requisites for judicial inquiry
+1. Actual case
+or controversy
+2. Standing
+(direct injury)
+3. Raised at
+earliest
+opportunity
+4. <i>Lis mota</i>
+(constitutional
+avoidance)
+Standing is flexible for transcendental importance. Facial challenges:
+allowed for free expression and similar fundamental rights, not penal
+statutes. Overbreadth does not apply to penal statutes except for speech.
+Laws burdening free expression are presumed <b>unconstitutional</b>
+and must meet strict scrutiny (<i>Calleja v. Executive Secretary</i>): lawful
+objective, compelling interest, least intrusive means. Jurisdiction can be
+raised anytime unless estoppel (<i>Tijam v. Sibonghanoy</i>, 15 years).
+Case
+Facts → Doctrine
+Zandueta v. De
+la Costa
+Abolished court; the judge accepted a new
+post, then sued after the Commission on
+Appointments rejected him: dismissed on
+estoppel; the Court avoided the constitutional
+issue.
+Ocampo v.
+Secretary of
+Justice
+The constitutional issue was unavoidable.
+Abolition in good faith is not a violation of
+security of tenure; bad faith is (Larin v.
+Executive Secretary). (Decided by lack of votes
+to invalidate.)
+Effect of a declaration of unconstitutionality
+Void from the start, with equitable exceptions
+General rule: as if no
+law ever existed
+Operative fact: past
+effects can be
+respected for fairness
+Not applied where the law is
+not tied to good-faith
+reliance (Fertiphil: return the
+money)
+Case
+Facts → Doctrine
+Municipality of
+Malabang v.
+Benito
+EO creating the municipality of Balabagan was
+void (Pelaez), but its prior existence had
+consequences (salaries paid, bridges built) that
+equity requires courts to recognize.
+Hacienda Luisita
+v. DAR
+The stock distribution option (1989) was held
+unconstitutional in 2011; the SCTEX had been
+built meanwhile. Operative fact: farmers
+received dividends from 1989; Hacienda
+received just compensation (the dispute turned
+on the 1989 reckoning).
+Planters
+Products v.
+Fertiphil
+A letter of instruction levy was unconstitutional;
+the bank could not invoke operative fact.
+Solutio indebiti applies: return the money.
+Lecturer: no strict guidelines, only fairness.
+
+--- PAGE 15 ---
+Political Law Review | Study Guide
+Page 15
+Case
+Facts → Doctrine
+Relative
+constitutionality
+(Central Bank
+Employees Assn.
+v. BSP)
+A law raising only managerial staff's pay
+passed equal protection. Eleven years later,
+with 7 similar laws made without the distinction,
+the same classification failed. A law may be
+valid then and invalid now (and vice versa)
+when circumstances significantly change.
+Judiciary and Constitutional Commissions
+Topic
+Rule / case
+JBC
+The SC has general supervision (ensures it
+follows its rules). Jardeleza v. Sereno/JBC: JBC
+denied Jardeleza due process by excluding him
+on a private allegation; the SC ordered him
+included and he was appointed the next day. Due
+process, transparency and Art. VIII, Sec. 14 (state
+the legal basis) apply to all collegiate courts.
+Missing the constitutional deadlines to decide
+cases does not oust jurisdiction but exposes
+judges to discipline.
+Staggered
+terms (Art.
+IX-A; Republic
+v. Imperial)
+CSC/COA: first Chairman 7 years, next 5, next 3.
+COMELEC: first three 7 years, next two 5, last
+two 3. A replacement serves only the unexpired
+balance to preserve the staggering.
+Funa v. Villar
+(COA)
+Chairman's term expired in 2007; Villar
+(commissioner appointed 2005) could not be
+promoted. No reappointment; promotional
+appointment allowed only for an accidental
+vacancy (death, resignation, removal), not an
+absolute one (expiry or retirement). The
+appointee's own remaining term must cover the
+unexpired term (waiving any excess).
+COMELEC
+regulation
+(Art. IX-C, Sec.
+4)
+UTAP v. COMELEC: ban on political materials in
+PUVs unconstitutional (private property, free
+expression). Requiring newspapers to give free
+space was an expropriation requiring
+compensation: invalid. Requiring broadcast
+airtime ("COMELEC hour") was upheld (air space
+is State-owned; stations hold franchises).
+Preventive
+suspension
+(not
+punishment)
+To prevent tampering with evidence and
+influencing witnesses. CSC 90 days; LGC 60
+days; Anti-Graft (RA 3019) 90 days; Ombudsman
+up to 6 months. Disciplinary penalties under 30
+days are final; longer ones appealable (Secretary,
+Commission en banc, CA, Rule 45). Procedure:
+fact-finding, prima facie finding, formal charge
+(internal) or notice of charge (outside complaint),
+then formal investigation. An invalid order entitles
+the employee to back salaries; a valid one does
+not, unless exonerated absolutely (Funa v. Villar:
+lowering the penalty is not exoneration).
+COA
+jurisdiction
+(Art. IX-D)
+No public funds exempt from audit: PAGCOR
+(Ermino/Figueroa v. PAGCOR), the Taipei
+economic office (MECO) to the extent it handles
+public funds (Funa v. MECO), PNRC to the extent
+of government funds. Statutes cannot exempt
+entities using public funds from COA.
+Limits of these notes
+The transcript contains fragments, unfinished cases and the
+lecturer's own corrections (e.g. Nov 3 on Vergara). Statutory
+thresholds (LGC, RA 11683) and specific case holdings were
+rebuilt from the transcript and may differ from the cited decisions
+in places. For exams, verify against the actual provisions and G.R.
+numbers. Items I could not confirm are labelled unclear in notes.
